@@ -1,4 +1,4 @@
-function groet_ochtendn() {
+function groet_ochtend() {
     document.getElementById("goed").innerText = "Goedemorgen!"
 }
 
